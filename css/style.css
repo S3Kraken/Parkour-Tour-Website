@@ -1218,6 +1218,14 @@
      color: #fff;
 }
 /** end our section **/
+
+
+.small-image {
+  width: 600px;
+  height: auto;
+}
+
+
 /** We_are section **/
  .We_are {
      padding-top: 90px;
